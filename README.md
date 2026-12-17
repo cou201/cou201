@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm David Estrada</h1>
-<h3 align="center">Semi-Senior Full Stack Developer · React · Next.js · TypeScript · Node.js · Python</h3>
+<h3 align="center">Senior Full Stack Developer · React · Next.js · TypeScript · Node.js · Python</h3>
 
 ![Generic GIF](https://i.pinimg.com/originals/12/b2/3a/12b23a7752e8a7a4464c1ff5e596237f.gif)
 
@@ -57,4 +57,5 @@ Full Stack Developer based in Medellín, Colombia, with 4+ years of experience b
 ## Contact
 
 [![email-icon](https://img.icons8.com/color/48/000000/gmail.png)](mailto:davidestradag200@gmail.com)
+
 
